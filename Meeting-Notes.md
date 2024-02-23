@@ -1,0 +1,19 @@
+## 02/23/24
+
+### Michael
+* Presented results for chunking and querying performance for AORC data for 2016.
+* There are diminishing returns beyond a particular chunk size.
+* Suggested using more hydrology-specific chunking parameters: 
+* week, two weeks for extreme events
+* month, year for general querying
+* for the spatial dimension, suggest looking at hydrologic units (HUCs)
+* refer to Irene's Jupyter notebook: https://github.com/CUAHSI/notebooks/blob/main/aorc/benchmarking-aorc-zarr-refactored.ipynb 
+
+### Tristie
+* Looking into compressing the output data
+* Irene suggested to consider the newly published forcing & output datasets on AWS: https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/index.html
+* Run code to read the metadata of these zarr files and figure out what chunking sizes have been used here
+
+### Arnav
+* Looking into efficient chunking schemes for point data
+* Will discuss more next week 
