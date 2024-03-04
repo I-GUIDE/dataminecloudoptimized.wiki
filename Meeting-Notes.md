@@ -13,6 +13,7 @@
 * Looking into compressing the output data
 * Irene suggested to consider the newly published forcing & output datasets on AWS: https://noaa-nwm-retrospective-3-0-pds.s3.amazonaws.com/index.html
 * Run code to read the metadata of these zarr files and figure out what chunking sizes have been used here
+*Update week February 26- March 1st went over files Irene suggested. Next will work on reading the codes into jupyter notebook
 
 ### Arnav
 * Looking into efficient chunking schemes for point data
