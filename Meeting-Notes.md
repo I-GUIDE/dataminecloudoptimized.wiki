@@ -18,3 +18,11 @@
 ### Arnav
 * Looking into efficient chunking schemes for point data
 * Will discuss more next week 
+
+## 22/03/2024
+
+### Michael
+* Finished looking through Github repositories and articles.
+* Implemented more hydrology-specific temporal and spatial measures for chunking schemes.
+* Working on ramping up to half of the fully available data set.
+* Encouraging the rest of the team to put their findings in a Jupyter notebook for easier documentation.
