@@ -33,7 +33,14 @@
 * Did benchmarking for day, month, year; for spatial - did rough lat-lon & units of area
 * Plan to put all the benchmarking results in a single notebook to make it easy to visualize
 * Irene will send bounding boxes for medium, large size domains
+* Goal: Optimal chunking schemes for hydrologic domains
 
 ### Arnav
+* Looking into point data, comparing against chunking strategies gridded data techniques
+* Using CHRTOUT data
+* temporal chunks, velocity(?)
+* measuring time for chunking
+* Goal: Identify optimal chunking scheme for point data
 
 ### Tristie
+* will update later
