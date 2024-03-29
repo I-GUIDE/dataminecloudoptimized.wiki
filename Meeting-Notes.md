@@ -26,3 +26,14 @@
 * Implemented more hydrology-specific temporal and spatial measures for chunking schemes.
 * Working on ramping up to half of the fully available data set.
 * Encouraging the rest of the team to put their findings in a Jupyter notebook for easier documentation.
+
+## 03/29/24
+
+### Michael
+* Did benchmarking for day, month, year; for spatial - did rough lat-lon & units of area
+* Plan to put all the benchmarking results in a single notebook to make it easy to visualize
+* Irene will send bounding boxes for medium, large size domains
+
+### Arnav
+
+### Tristie
