@@ -17,7 +17,10 @@
 
 ### Arnav
 * Looking into efficient chunking schemes for point data
-* Will discuss more next week 
+* Pushed point data chunking script to the repo
+* Trying to verify if code works as intended and setting up slurm script
+* Want to identify more test cases and schemas
+* Abstraction is set up so I just need to modify my "tests" and "chunkSchemas" from now on
 
 ## 22/03/2024
 
