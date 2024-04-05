@@ -53,3 +53,7 @@
 
 ### Tristie
 * Want to look into the downloading speed Irene suggested from the s3 bucket
+* Work for this week:
+  * Comparing chunking schemes used in the newest AWS S3 bucket versus the one developed by Michael
+  * Download a month's data (Zarr files) from AWS and compare the benchmarking performance (using Michael's benchmarking code) for the two sets of files - here we are comparing how the difference in the chunk sizes affects the benchmarking results
+  * Then compare the difference between having the data on AWS versus locally on Anvil - here we are using the same dataset for both cases
