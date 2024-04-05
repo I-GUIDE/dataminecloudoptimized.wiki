@@ -46,4 +46,4 @@
 * Goal: Identify optimal chunking scheme for point data
 
 ### Tristie
-* will update later
+* Have been trying to learn how to compress dataset 
