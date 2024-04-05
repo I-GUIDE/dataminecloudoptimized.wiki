@@ -51,5 +51,5 @@
 
 ## 04/5/24
 
-###Tristie
-*Want to look into the downloading speed Irene suggested from the s3 bucket
+### Tristie
+* Want to look into the downloading speed Irene suggested from the s3 bucket
