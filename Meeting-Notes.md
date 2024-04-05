@@ -48,3 +48,8 @@
 ### Tristie
 * Have been trying to learn how to compress a dataset
 * Would like to have a successful chunking scheme, not sure why it does not work on my end
+
+## 04/5/24
+
+###Tristie
+*Want to look into the downloading speed Irene suggested from the s3 bucket
