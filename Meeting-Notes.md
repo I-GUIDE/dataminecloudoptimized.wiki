@@ -47,7 +47,7 @@
 
 ### Tristie
 * Have been trying to learn how to compress a dataset
-* Would like to have a successful chunking scheme, not sure why it does not work on my end
+* Would like to have a successful chunking scheme, not sure why it does not work on my end (can load datasets, but cannot extract data)
 
 ## 04/5/24
 
